@@ -1,0 +1,14 @@
+{
+  "name": "sales-order-system",
+  "version": "1.0.0",
+  "description": "销售订单管理系统",
+  "private": true,
+  "scripts": {
+    "install:all": "cd client && npm install && cd ../server && npm install",
+    "build": "cd client && npm run build",
+    "start": "cd server && npm start"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
